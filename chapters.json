@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "Introduction · What can be inferred from a sample?",
+    "file": "docs/00.md"
+  },
+  {
+    "title": "1 · Learning from examples or measurements",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2 · How much of a probability law must be learned?",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3 · When minimizing observed loss works",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4 · Quantitative guarantees for binary losses",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5 · Risk bounds beyond labels",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6 · Selecting model capacity",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7 · Inference from unstable measurements",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8 · Predictions at designated inputs",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9 · Learning with linear scores and nonlinear features",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10 · Margins and support vectors for classification",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11 · Support-vector methods for numeric prediction",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "12 · Evaluate support-vector classifiers on recognition tasks",
+    "file": "docs/12.md"
+  },
+  {
+    "title": "13 · Selecting complexity",
+    "file": "docs/13.md"
+  },
+  {
+    "title": "14 · Uniform event frequencies",
+    "file": "docs/14.md"
+  },
+  {
+    "title": "15 · Uniform concentration for real functions",
+    "file": "docs/15.md"
+  },
+  {
+    "title": "16 · When data looks too good",
+    "file": "docs/16.md"
+  },
+  {
+    "title": "Comments and further reading",
+    "file": "docs/review.md"
+  },
+  {
+    "title": "Sources and edition notes",
+    "file": "docs/references.md"
+  }
+]
